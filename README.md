@@ -54,8 +54,10 @@ Ships as both a single-file CLI and a full web app.
 
 `Python` `TypeScript` `FastAPI` `Next.js` `Docker` `Postgres`
 
+<!--
 ---
 
 ## 📈 GitHub stats
 
 ![Timofey's GitHub stats](https://github-readme-stats.vercel.app/api?username=tim1100011&show_icons=true&theme=default&hide_border=true)
+-->
