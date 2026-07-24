@@ -59,5 +59,5 @@ Ships as both a single-file CLI and a full web app.
 
 ## 📈 GitHub stats
 
-![Timofey's GitHub stats](https://github-readme-stats.vercel.app/api?username=tim1100011&show_icons=true&theme=default&hide_border=true)
+![Timofey's GitHub stats](https://github-stats-extended.vercel.app/api?username=tim1100011&show_icons=true&theme=default&hide_border=true)
 -->
